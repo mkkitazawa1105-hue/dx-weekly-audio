@@ -7,7 +7,7 @@
   <link>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/</link>
   <description>医療DX・糖尿病デジタルヘルス領域の週次ニュース解説（自動生成による対話形式音声）。個人利用の限定公開フィード。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 22 Nov 2026 07:10:43 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 07:10:43 +0900</lastBuildDate>
   <atom:link href="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/podcast.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/cover.png</url>
@@ -19,6 +19,34 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Health &amp; Fitness"/>
+  <item>
+    <title>Run #32（2026-11-29）</title>
+    <guid isPermaLink="false">dxweekly-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-11-29_dialogue_full.mp3" length="11454668" type="audio/mpeg"/>
+    <itunes:episode>32</itunes:episode>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2026-11-29（Run #32）<br/>
+<br/>
+全体要約：<br/>
+今週いちばん大きいのは、日本糖尿病学会が11月25日に1型糖尿病のステージ分類に関するコンセンサスステートメントを公表したことです。ADAのステージ分類の採用を支持し、ステージ2を「介入すべき病的状態」と位置づけ、第一度近親者を最優先のスクリーニング対象としました。海外では、FDAがTandem Mobi全機種のリコールを最も深刻な分類と判定しました（誤った閉塞アラームによる注入停止、重篤1,248件、死亡0）。ほかに、MiniMed決算と完全閉ループ競争、CVS Caremark/AetnaのCGM給付切り替え、財制審による特定健診の費用対効果の指摘、PMDA報告システムの12月12〜13日停止、JMDCを用いた妊娠中の明らかな糖尿病の研究などを取り上げます。<br/>
+<br/>
+方針：会話形式です。情報量を優先し、水増しはしません。PMIDとDOIは読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：charon（男性・落ち着いた声）／sulafat（女性・温かみのある声）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（1分24秒） オープニングと今週の結論<br/>
+第2章 01:24 開始（1分48秒） 日本糖尿病学会：1型糖尿病ステージ分類のコンセンサス<br/>
+第3章 03:12 開始（1分55秒） ステージ分類の対象者・課題とKIBOU-T1D<br/>
+第4章 05:08 開始（1分34秒） FDA：Tandem Mobi全機種の最重度リコール<br/>
+第5章 06:42 開始（1分27秒） MiniMed決算・Insuletと完全閉ループの競争<br/>
+第6章 08:09 開始（1分21秒） CVS Caremark/AetnaのCGM給付切り替えとメディケア<br/>
+第7章 09:30 開始（1分37秒） 1型細胞療法（VX-017、Sana）・AI・国内データ基盤<br/>
+第8章 11:07 開始（1分35秒） 財制審の特定健診指摘とPMDA報告システム停止<br/>
+第9章 12:42 開始（1分49秒） 国内研究：妊娠中の明らかな糖尿病、TIDE-Jほか<br/>
+第10章 14:31 開始（1分24秒） 研究への示唆、シンクヘルス、来週の注目点<br/>
+<br/>
+合計：15分54秒（10章）]]></description>
+  </item>
   <item>
     <title>Run #31（2026-11-22）</title>
     <guid isPermaLink="false">dxweekly-2026-11-22</guid>
