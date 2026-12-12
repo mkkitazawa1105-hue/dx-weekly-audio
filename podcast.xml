@@ -7,7 +7,7 @@
   <link>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/</link>
   <description>医療DX・糖尿病デジタルヘルス領域の週次ニュース解説（自動生成による対話形式音声）。個人利用の限定公開フィード。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 29 Nov 2026 07:10:43 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 06:54:18 +0900</lastBuildDate>
   <atom:link href="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/podcast.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/cover.png</url>
@@ -19,6 +19,65 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Health &amp; Fitness"/>
+  <item>
+    <title>Run #34（2026-12-13）</title>
+    <guid isPermaLink="false">dxweekly-2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-13_dialogue_full.mp3" length="11821293" type="audio/mpeg"/>
+    <itunes:episode>34</itunes:episode>
+    <itunes:subtitle>今週は、メトホルミンの使用上の注意が改訂され、ミトコンドリア病の患者には投与しないことが望ましいと書き加えられました</itunes:subtitle>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2026-12-13（Run #34・Claude 版）<br/>
+<br/>
+【全体要約】<br/>
+今週は、メトホルミンの使用上の注意が改訂され、ミトコンドリア病の患者には投与しないことが望ましいと書き加えられました。国内では、血糖自己測定の検査薬を薬局で市販する方向が厚生労働省の部会で了承され（報道）、電子カルテ情報共有サービスは2027年1月中旬に全国運用の開始を諮る段取りです。海外では、オルフォルグリプロンが米国で2型糖尿病の適応を取りました（会社発表）。ほかに、特定健診の2024年度実施率、1型糖尿病のステージ分類の学会文書、Dexcom G7 15日タイプの国内発売日（12月21日）、国内の研究4本を取り上げます。<br/>
+<br/>
+作り方：調べものと台本は Claude、声は Google の読み上げです。PMID と DOI は読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：Sulafat（司会・女性）／Charon（解説・男性）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（1分8秒） オープニングと今週の結論<br/>
+第2章 01:08 開始（1分16秒） メトホルミンの添付文書改訂：ミトコンドリア病<br/>
+第3章 02:25 開始（1分51秒） 血糖自己測定の検査薬を薬局で市販へ<br/>
+第4章 04:16 開始（1分21秒） 電子カルテ情報共有サービス：全国運用は1月中旬に諮る<br/>
+第5章 05:38 開始（1分30秒） 特定健診・保健指導：実施率と成果連動の見直し案<br/>
+第6章 07:08 開始（1分34秒） 日本糖尿病学会：発症前の1型糖尿病の考え方<br/>
+第7章 08:43 開始（1分14秒） オルフォルグリプロン：米国で2型糖尿病の適応<br/>
+第8章 09:57 開始（1分21秒） デクスコムG7 15日タイプ：国内は12月21日発売<br/>
+第9章 11:18 開始（0分54秒） 中医協と、マンジャロの訪日客への処方<br/>
+第10章 12:13 開始（1分49秒） 国内研究：4本<br/>
+第11章 14:02 開始（1分22秒） 診療と研究への示唆<br/>
+第12章 15:25 開始（0分59秒） 来週の注目点とまとめ<br/>
+<br/>
+合計：16分25秒（12章）]]></description>
+  </item>
+  <item>
+    <title>Run #33（2026-12-06）</title>
+    <guid isPermaLink="false">dxweekly-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-06_dialogue_full.mp3" length="11393900" type="audio/mpeg"/>
+    <itunes:episode>33</itunes:episode>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2026-12-06（Run #33）<br/>
+<br/>
+全体要約：<br/>
+今週は「使える手段の入れ替わり」が続きました。国内では、日本メドトロニックがガーディアン4のアプリ用キットを2026年12月25日の出荷で販売終了とし、ガーディアンアプリも2027年11月30日でサービスを終えます（780G用は継続）。薬事審議会の部会は経口の肥満症治療薬フォンデイオ（オルフォルグリプロン）の承認を了承しました（報道）。DPP-4阻害薬3剤には初の後発品が出ました。海外では、CMSがインスリン非使用の2型へのCGM適用拡大を条件付きで提案し、Beta Bionicsの3モードのアルゴリズムがFDAのクリアランスを得ました。ほかに、シンクヘルスのオンラインショップ閉店、J-DPPの早期体重変化と脂肪肝指数、福島県民健康調査などの国内研究を取り上げます。<br/>
+<br/>
+方針：会話形式です。情報量を優先し、水増しはしません。PMIDとDOIは読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：charon（男性・落ち着いた声）／sulafat（女性・温かみのある声）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（1分34秒） オープニングと今週の結論<br/>
+第2章 01:33 開始（1分18秒） 日本メドトロニック：ガーディアン4（アプリ用）販売終了とアプリ終了<br/>
+第3章 02:52 開始（1分56秒） フォンデイオ（オルフォルグリプロン）部会了承<br/>
+第4章 04:47 開始（1分51秒） DPP-4阻害薬の初の後発品、中医協・議連・DWAP<br/>
+第5章 06:38 開始（1分51秒） CMS：インスリン非使用2型へのCGM適用拡大の提案<br/>
+第6章 08:29 開始（1分57秒） Beta Bionics 3D Intelligenceとパッチポンプ競争<br/>
+第7章 10:26 開始（1分20秒） シンクヘルス：オンラインショップ閉店<br/>
+第8章 11:46 開始（1分48秒） 国内研究：J-DPPとFLI、福島県民健康調査ほか<br/>
+第9章 13:34 開始（1分25秒） 研究への示唆<br/>
+第10章 14:58 開始（0分51秒） 来週の注目点とまとめ<br/>
+<br/>
+合計：15分49秒（10章）]]></description>
+  </item>
   <item>
     <title>Run #32（2026-11-29）</title>
     <guid isPermaLink="false">dxweekly-2026-11-29</guid>
