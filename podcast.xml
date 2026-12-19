@@ -7,7 +7,7 @@
   <link>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/</link>
   <description>医療DX・糖尿病デジタルヘルス領域の週次ニュース解説（自動生成による対話形式音声）。個人利用の限定公開フィード。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 13 Dec 2026 06:54:18 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 04:30:08 +0900</lastBuildDate>
   <atom:link href="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/podcast.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/cover.png</url>
@@ -19,6 +19,37 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Health &amp; Fitness"/>
+  <item>
+    <title>Run #35（2026-12-20）</title>
+    <guid isPermaLink="false">dxweekly-2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 04:29:46 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-20_dialogue_full.mp3" length="11179341" type="audio/mpeg"/>
+    <itunes:episode>35</itunes:episode>
+    <itunes:subtitle>今週は、マンジャロ（チルゼパチド）の適正使用をめぐる動きが重なりました</itunes:subtitle>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2026-12-20（Run #35・Claude 版）<br/>
+<br/>
+【全体要約】<br/>
+今週は、マンジャロ（チルゼパチド）の適正使用をめぐる動きが重なりました。厚生労働省は医療機関へのヒアリングを行うと表明し、産婦人科の学会は経口避妊薬の効果が弱まるおそれを注意喚起し（報道）、適応外使用による飢餓性ケトアシドーシスの国内症例2例（うち1例は疑い・抄録で確認）も報告されました。飲み薬のGLP-1受容体作動薬フォンデイオは、12月24日の薬事審議会に承認の可否が報告される段取りで、最適使用推進ガイドラインも並んでいます（正式承認は未確認）。海外では、アメリカ糖尿病学会の2027年版の診療指針がCGMの対象を広げ、セマグルチドとカグリリンチドの配合注射が米国で肥満症の承認を得ました（会社発表）。制度では、2027年度薬価改定の3大臣合意、電子処方箋の導入状況と新機能、特定健診の腹囲の見直しの検討、臨床研究登録システムの停止を取り上げます。ほかに、国家試験での血糖測定機器の持ち込み、米国でのアプリの是正、国内の研究3本です。<br/>
+<br/>
+作り方：調べものと台本は Claude、声は Google の読み上げです。PMID と DOI は読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：Sulafat（司会・女性）／Charon（解説・男性）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（0分52秒） オープニングと今週の結論<br/>
+第2章 00:52 開始（2分11秒） マンジャロ：医療機関へのヒアリング、避妊薬、適応外使用の症例<br/>
+第3章 03:03 開始（1分5秒） フォンデイオ：12月24日の薬事審議会に報告へ<br/>
+第4章 04:08 開始（1分1秒） 米国：カグリリンチドとセマグルチドの配合注射が肥満症で承認<br/>
+第5章 05:09 開始（1分22秒） アメリカ糖尿病学会：2027年版の診療指針<br/>
+第6章 06:32 開始（1分30秒） 機器の安全情報と、国家試験での機器の持ち込み<br/>
+第7章 08:02 開始（1分26秒） 来年度の薬価改定と、診療報酬の追加対応<br/>
+第8章 09:29 開始（0分59秒） 電子処方箋：導入の現状と、次の機能<br/>
+第9章 10:28 開始（1分28秒） 特定健診の腹囲、データの二次利用、臨床研究の登録システム停止<br/>
+第10章 11:56 開始（1分24秒） 国内研究：三本<br/>
+第11章 13:21 開始（1分23秒） 診療と研究への示唆<br/>
+第12章 14:44 開始（0分47秒） 来週の注目点とまとめ<br/>
+<br/>
+合計：15分31秒（12章）]]></description>
+  </item>
   <item>
     <title>Run #34（2026-12-13）</title>
     <guid isPermaLink="false">dxweekly-2026-12-13</guid>
