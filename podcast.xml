@@ -7,7 +7,7 @@
   <link>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/</link>
   <description>医療DX・糖尿病デジタルヘルス領域の週次ニュース解説（自動生成による対話形式音声）。個人利用の限定公開フィード。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 20 Dec 2026 04:30:08 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 04:26:34 +0900</lastBuildDate>
   <atom:link href="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/podcast.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/cover.png</url>
@@ -20,9 +20,39 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Health &amp; Fitness"/>
   <item>
+    <title>Run #36（2026-12-27）</title>
+    <guid isPermaLink="false">dxweekly-2026-12-27</guid>
+    <pubDate>Sun, 27 Dec 2026 04:26:10 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-27_dialogue_full.mp3" length="11716749" type="audio/mpeg"/>
+    <itunes:episode>36</itunes:episode>
+    <itunes:subtitle>今週は、GLP-1受容体作動薬とGIP/GLP-1受容体作動薬の使用上の注意が改訂され（12月23日）、重度の食欲減退・下痢・嘔吐に続く急性腎障害、栄養障害、ケトアシドーシスと、視覚異常時の眼科受診の指導が加わりました</itunes:subtitle>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2026-12-27（Run #36・Claude 版）<br/>
+<br/>
+【全体要約】<br/>
+今週は、GLP-1受容体作動薬とGIP/GLP-1受容体作動薬の使用上の注意が改訂され（12月23日）、重度の食欲減退・下痢・嘔吐に続く急性腎障害、栄養障害、ケトアシドーシスと、視覚異常時の眼科受診の指導が加わりました。飲み薬のGLP-1受容体作動薬フォンデイオは12月24日に肥満症で承認されたと報じられました（薬価収載と発売日は未確認）。日本糖尿病学会はCGMの適正使用指針を改訂し、デクスコムG7 15デイを追加しました。制度では、来年度予算の大臣折衝で医療DXの加算に上乗せする方針が示され、中医協に見直し案と薬価改定の骨子案が出ました。ほかに、マイナ保険証の利用率とカードリーダー更新、臨床研究登録システムの停止の続き、米国での1型糖尿病の細胞治療の治験開始許可（報道）、国内の研究3本を取り上げます。<br/>
+<br/>
+作り方：調べものと台本は Claude、声は Google の読み上げです。PMID と DOI は読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：Sulafat（司会・女性）／Charon（解説・男性）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（0分57秒） オープニングと今週の結論<br/>
+第2章 00:57 開始（2分27秒） GLP-1受容体作動薬：使用上の注意の改訂<br/>
+第3章 03:24 開始（1分26秒） フォンデイオ：肥満症で承認<br/>
+第4章 04:51 開始（1分25秒） CGM：学会の適正使用指針が改訂、G7 15デイを追加<br/>
+第5章 06:16 開始（1分18秒） 海外：1型糖尿病の細胞治療が治験へ<br/>
+第6章 07:35 開始（1分46秒） 来年度予算：医療DXの加算に上乗せ<br/>
+第7章 09:22 開始（1分7秒） 薬価改定の骨子と、来年度予算案<br/>
+第8章 10:30 開始（1分16秒） マイナ保険証の利用率と、臨床研究の登録システム<br/>
+第9章 11:46 開始（1分37秒） 国内研究：三本<br/>
+第10章 13:24 開始（1分37秒） 診療と研究への示唆<br/>
+第11章 15:02 開始（1分13秒） 来週の注目点とまとめ<br/>
+<br/>
+合計：16分16秒（11章）]]></description>
+  </item>
+  <item>
     <title>Run #35（2026-12-20）</title>
     <guid isPermaLink="false">dxweekly-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 04:29:46 +0900</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-20_dialogue_full.mp3" length="11179341" type="audio/mpeg"/>
     <itunes:episode>35</itunes:episode>
     <itunes:subtitle>今週は、マンジャロ（チルゼパチド）の適正使用をめぐる動きが重なりました</itunes:subtitle>
