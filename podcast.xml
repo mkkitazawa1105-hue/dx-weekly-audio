@@ -7,7 +7,7 @@
   <link>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/</link>
   <description>医療DX・糖尿病デジタルヘルス領域の週次ニュース解説（自動生成による対話形式音声）。個人利用の限定公開フィード。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 27 Dec 2026 04:26:34 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 03 Jan 2027 04:32:20 +0900</lastBuildDate>
   <atom:link href="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/podcast.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://mkkitazawa1105-hue.github.io/dx-weekly-audio/cover.png</url>
@@ -20,9 +20,39 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Health &amp; Fitness"/>
   <item>
+    <title>Run #37（2027-01-03）</title>
+    <guid isPermaLink="false">dxweekly-2027-01-03</guid>
+    <pubDate>Sun, 03 Jan 2027 04:31:58 +0900</pubDate>
+    <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2027-01-03_dialogue_full.mp3" length="11056653" type="audio/mpeg"/>
+    <itunes:episode>37</itunes:episode>
+    <itunes:subtitle>年末年始の今週は、新しい安全情報や承認は確かめた範囲で見つからず、電子カルテ情報共有サービスで使う検査の新しいコードの仕様（12月28日）と、3月1日に始まるOTC類似薬の追加負担の説明資料が柱です</itunes:subtitle>
+    <description><![CDATA[医療DX朝ブリーフィング 音声版 2027-01-03（Run #37・Claude 版）<br/>
+<br/>
+【全体要約】<br/>
+年末年始の今週は、新しい安全情報や承認は確かめた範囲で見つからず、電子カルテ情報共有サービスで使う検査の新しいコードの仕様（12月28日）と、3月1日に始まるOTC類似薬の追加負担の説明資料が柱です。新しいコードは検査項目・材料・単位の3つで決まる17桁で、ジェイラックコードとどちらかを選べるようにする、という内容です。飲み薬のGLP-1受容体作動薬フォンデイオは、PMDAの一覧で12月24日の承認を確認しました（薬価収載と発売日は未確認）。来年度予算案の医療DXは935億円、臨床研究の登録システムは停止が続いています。海外は、米国の肥満症薬の自費価格、CGMの適用拡大案（国の決定ではなく審査機関の改定案）、メディケア薬価交渉の第2弾の発効です。国内研究は、体組成と血糖目標の達成、抗うつ薬とヘモグロビンA1c、SGLT2阻害薬と尿酸の3本を取り上げます。<br/>
+<br/>
+作り方：調べものと台本は Claude、声は Google の読み上げです。PMID と DOI は読み上げず、略語には日本語の言い換えを添えます。<br/>
+話者：Sulafat（司会・女性）／Charon（解説・男性）<br/>
+<br/>
+章一覧：<br/>
+第1章 00:00 開始（0分47秒） オープニングと今週の結論<br/>
+第2章 00:47 開始（1分38秒） 安全情報：今週は新しい改訂なし<br/>
+第3章 02:26 開始（1分15秒） フォンデイオ：公的な一覧で承認を確認<br/>
+第4章 03:41 開始（1分5秒） 電子カルテ情報共有サービス：検査の新しいコード<br/>
+第5章 04:47 開始（1分15秒） 新しいコードで、現場の手間はどう変わるか<br/>
+第6章 06:03 開始（2分4秒） OTC類似薬：3月1日から薬剤費の4分の1が追加負担に<br/>
+第7章 08:07 開始（1分1秒） 予算と情報セキュリティ<br/>
+第8章 09:08 開始（1分33秒） 海外：肥満症薬の自費価格と、CGMの適用拡大案<br/>
+第9章 10:41 開始（2分5秒） 国内研究：3本<br/>
+第10章 12:47 開始（1分38秒） 診療と研究への示唆<br/>
+第11章 14:25 開始（0分55秒） 来週の注目点とまとめ<br/>
+<br/>
+合計：15分21秒（11章）]]></description>
+  </item>
+  <item>
     <title>Run #36（2026-12-27）</title>
     <guid isPermaLink="false">dxweekly-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 04:26:10 +0900</pubDate>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://mkkitazawa1105-hue.github.io/dx-weekly-audio/audio/2026-12-27_dialogue_full.mp3" length="11716749" type="audio/mpeg"/>
     <itunes:episode>36</itunes:episode>
     <itunes:subtitle>今週は、GLP-1受容体作動薬とGIP/GLP-1受容体作動薬の使用上の注意が改訂され（12月23日）、重度の食欲減退・下痢・嘔吐に続く急性腎障害、栄養障害、ケトアシドーシスと、視覚異常時の眼科受診の指導が加わりました</itunes:subtitle>
